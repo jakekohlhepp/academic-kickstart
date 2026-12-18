@@ -28,8 +28,8 @@ presentations = [
 publication_types = ["4"]
 
 # Publication name and optional abbreviated version.
-publication = ""
-publication_short = "UPDATED DRAFT"
+publication = "Revise and Resubmit at *Journal of Labor Economics*"
+publication_short = ""
 
 # Abstract and optional shortened version.
 abstract = ""
